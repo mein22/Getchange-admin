@@ -4,8 +4,8 @@
           <p class="px-4 text-[#013C61] font-semibold">Invoice</p>
           <div class="flex items-center justify-center gap-2">
             <p><span class="border border-[#013C611A] px-1">1</span> of 8</p>
-            <img src="../assets/icons/arrow-left.png" class="w-4 h-4 mt-1 cursor-pointer" />
-            <img src="../assets/icons/arrow-right.png" class="w-4 h-4 mt-1 cursor-pointer" />
+            <img src="@/assets/icons/arrow-left.png" class="w-4 h-4 mt-1 cursor-pointer" />
+            <img src="@/assets/icons/arrow-right.png" class="w-4 h-4 mt-1 cursor-pointer" />
           </div>
         </div>
 
